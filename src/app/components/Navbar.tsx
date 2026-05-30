@@ -10,7 +10,11 @@ const navLinks = [
   { label: "Company", href: "#company" },
 ];
 
-export default function Navbar() {
+interface NavbarProps {
+  onLaunchDemo?: () => void;
+}
+
+export default function Navbar({ onLaunchDemo }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -58,12 +62,12 @@ export default function Navbar() {
           >
             Log in
           </a>
-          <a
-            href="#cta"
-            className="text-[13px] font-medium text-surface bg-foreground hover:bg-foreground/90 px-5 py-2 rounded-md transition-colors duration-200"
+          <button
+            onClick={() => onLaunchDemo?.()}
+            className="text-[13px] font-medium text-surface bg-foreground hover:bg-foreground/90 px-5 py-2 rounded-md transition-colors duration-200 cursor-pointer"
           >
-            Request demo
-          </a>
+            Launch demo
+          </button>
         </div>
 
         {/* Mobile toggle */}
@@ -96,13 +100,15 @@ export default function Navbar() {
                   {link.label}
                 </a>
               ))}
-              <a
-                href="#cta"
-                className="text-sm font-medium text-surface bg-foreground hover:bg-foreground/90 px-5 py-2.5 rounded-md text-center transition-colors"
-                onClick={() => setMobileOpen(false)}
+              <button
+                onClick={() => {
+                  setMobileOpen(false);
+                  onLaunchDemo?.();
+                }}
+                className="text-sm font-medium text-surface bg-foreground hover:bg-foreground/90 px-5 py-2.5 rounded-md text-center transition-colors cursor-pointer"
               >
-                Request demo
-              </a>
+                Launch demo
+              </button>
             </div>
           </motion.div>
         )}

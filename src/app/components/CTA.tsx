@@ -24,8 +24,8 @@ export default function CTA() {
           </h2>
 
           <p className="text-[15px] text-muted leading-[1.7] max-w-md mb-2">
-            Request a demo at nexaflow.io and see your full supplier network
-            mapped in under 10 minutes. No credit card required.
+            Launch the interactive demo and see your full supplier network
+            mapped in under 10 minutes. Desktop and laptop only.
           </p>
           <p className="text-[12px] text-muted/70 mb-10">
             Limited early access slots for Q3 2026.
@@ -33,10 +33,10 @@ export default function CTA() {
 
           <div className="flex items-center gap-6">
             <a
-              href="#"
+              href="#demo-launcher"
               className="group inline-flex items-center gap-2 text-[13px] font-medium text-surface bg-foreground hover:bg-foreground/90 px-6 py-2.5 rounded-md transition-colors duration-200"
             >
-              Request a demo
+              Launch demo
               <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a

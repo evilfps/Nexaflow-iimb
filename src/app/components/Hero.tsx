@@ -62,10 +62,10 @@ export default function Hero() {
             className="flex items-center gap-6"
           >
             <a
-              href="#cta"
+              href="#demo-launcher"
               className="group inline-flex items-center gap-2 text-[13px] font-medium text-surface bg-foreground hover:bg-foreground/90 px-6 py-2.5 rounded-md transition-colors duration-200"
             >
-              Request a demo
+              Launch demo
               <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a

@@ -28,7 +28,7 @@ function createAmbientPad(ctx: AudioContext) {
   const oscillators: OscillatorNode[] = [];
   const gains: GainNode[] = [];
   let chordIndex = 0;
-  let intervalId: ReturnType<typeof setInterval>;
+
 
   function playChord(index: number) {
     // fade out old oscillators
@@ -79,7 +79,7 @@ function createAmbientPad(ctx: AudioContext) {
   playChord(0);
 
   // cycle chords every 12 seconds
-  intervalId = setInterval(() => {
+  const intervalId = setInterval(() => {
     chordIndex = (chordIndex + 1) % chords.length;
     playChord(chordIndex);
   }, 12000);

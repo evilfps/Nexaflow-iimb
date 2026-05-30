@@ -55,7 +55,7 @@ export default function SocialProof() {
           className="max-w-2xl"
         >
           <blockquote className="text-[17px] font-light leading-[1.6] text-foreground mb-6">
-            "NexaFlow flagged a supplier concentration risk we had completely missed. We diversified three months before a geopolitical event shut down our primary source. That early warning saved us an estimated $2.3M in lost production."
+            &ldquo;NexaFlow flagged a supplier concentration risk we had completely missed. We diversified three months before a geopolitical event shut down our primary source. That early warning saved us an estimated $2.3M in lost production.&rdquo;
           </blockquote>
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center text-[11px] font-medium text-accent">
