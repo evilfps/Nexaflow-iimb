@@ -18,13 +18,13 @@ export default function Hero() {
         <NetworkMap />
       </motion.div>
 
-      <div className="relative z-10 max-w-6xl mx-auto px-6 pt-28 pb-20">
+      <div className="relative z-10 max-w-6xl mx-auto px-6 pt-20 md:pt-28 pb-16 md:pb-20">
         {/* Top label */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="mb-8"
+          className="mb-6 md:mb-8"
         >
           <span className="inline-block px-3 py-1.5 rounded-full bg-surface border border-border text-[11px] uppercase tracking-[0.15em] text-muted font-mono shadow-sm">
             Supply Chain Intelligence
@@ -32,12 +32,12 @@ export default function Hero() {
         </motion.div>
 
         {/* Headline */}
-        <div className="max-w-3xl">
+        <div className="w-full max-w-2xl md:max-w-3xl">
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[clamp(2.8rem,6vw,4.8rem)] font-light leading-[1.08] tracking-tight mb-8"
+            className="text-[clamp(2.2rem,5.5vw,4.8rem)] font-light leading-[1.08] tracking-tight mb-6 md:mb-8"
           >
             See risk before
             <br />
@@ -48,7 +48,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[15px] text-muted leading-[1.7] max-w-lg mb-10"
+            className="text-[15px] text-muted leading-[1.7] max-w-md md:max-w-lg mb-8 md:mb-10"
           >
             NexaFlow maps your entire supplier network in real time, surfaces
             hidden vulnerabilities, and gives you the intelligence to act before
@@ -59,7 +59,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.65, ease: [0.16, 1, 0.3, 1] }}
-            className="flex items-center gap-6"
+            className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6"
           >
             <a
               href="#demo-launcher"

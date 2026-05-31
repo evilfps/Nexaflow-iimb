@@ -13,7 +13,6 @@ import DemoLauncher from "./components/DemoLauncher";
 import InteractiveDemo from "./components/InteractiveDemo";
 import CTA from "./components/CTA";
 import Footer from "./components/Footer";
-import AmbientAudio from "./components/AmbientAudio";
 import { StageId } from "./components/demo/DemoSidebar";
 
 export default function Home() {
@@ -45,7 +44,6 @@ export default function Home() {
         <CTA />
       </main>
       <Footer />
-      <AmbientAudio />
       <InteractiveDemo
         open={demoOpen}
         onClose={() => setDemoOpen(false)}
